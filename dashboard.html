@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | CarePoint Clinic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="dashboard">
+  <div id="site-header"></div>
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <span class="eyebrow">Patient dashboard</span>
+          <h2 id="dashboardWelcome">Welcome</h2>
+          <p>View, update, and delete your appointments from one place.</p>
+        </div>
+
+        <div id="dashboardMessage"></div>
+
+        <div class="dashboard-grid">
+          <aside class="summary-stack">
+            <div class="summary-card">
+              <h3>Quick Summary</h3>
+              <div class="summary-box">
+                <p class="muted">Total Appointments</p>
+                <h2 id="totalAppointments">0</h2>
+              </div>
+              <div class="summary-box">
+                <p class="muted">Confirmed</p>
+                <h2 id="confirmedAppointments">0</h2>
+              </div>
+              <div class="summary-box">
+                <p class="muted">Pending</p>
+                <h2 id="pendingAppointments">0</h2>
+              </div>
+              <a href="book.html" class="btn btn-secondary" style="width:100%;margin-top:1rem;">New Appointment</a>
+            </div>
+          </aside>
+
+          <div class="table-card">
+            <div id="appointmentsContainer"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

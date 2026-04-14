@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctors | CarePoint Clinic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="doctors">
+  <div id="site-header"></div>
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <span class="eyebrow">Medical team</span>
+          <h2>Find the right doctor for your need</h2>
+          <p>This page includes dynamic search and specialty filters powered by JavaScript.</p>
+        </div>
+
+        <div class="search-panel">
+          <div style="flex:2; min-width:220px;">
+            <label for="doctorSearch">Search doctor or specialty</label>
+            <input type="text" id="doctorSearch" placeholder="Type the name of your doctor">
+          </div>
+          <div style="flex:1; min-width:180px;">
+            <label for="specialtyFilter">Specialty</label>
+            <select id="specialtyFilter">
+              <option value="all">All specialties</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="doctor-grid" id="doctorGrid"></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

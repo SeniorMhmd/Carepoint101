@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment | CarePoint Clinic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="book">
+  <div id="site-header"></div>
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <span class="eyebrow" id="bookingEyebrow">Book appointment</span>
+          <h2 id="bookingTitle">Schedule a new appointment</h2>
+          <p>This page includes dynamic time slots and JavaScript validation before form submission.</p>
+        </div>
+
+        <div class="form-card" style="max-width:900px;margin:0 auto;">
+          <div id="bookingMessage"></div>
+          <form id="bookingForm" class="form-grid" data-popup="true">
+            <div class="field full">
+              <label for="doctor_id">Doctor</label>
+              <select name="doctor_id" id="doctor_id" data-required="true">
+                <option value="">Select doctor</option>
+              </select>
+              <small class="error-text" data-error-for="doctor_id"></small>
+            </div>
+            <div class="field">
+              <label for="phone">Phone Number</label>
+              <input type="text" id="phone" name="phone" data-required="true">
+              <small class="error-text" data-error-for="phone"></small>
+            </div>
+            <div class="field">
+              <label for="appointment_date">Appointment Date</label>
+              <input type="date" id="appointment_date" name="appointment_date" data-required="true">
+              <small class="error-text" data-error-for="appointment_date"></small>
+            </div>
+            <div class="field">
+              <label for="appointment_time">Appointment Time</label>
+              <select id="appointment_time" name="appointment_time" data-required="true">
+                <option value="">Select time</option>
+              </select>
+              <small class="error-text" data-error-for="appointment_time"></small>
+            </div>
+            <div class="field" id="statusWrap" style="display:none;">
+              <label for="status">Status</label>
+              <select name="status" id="status">
+                <option>Pending</option>
+                <option>Confirmed</option>
+                <option>Cancelled</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="notes">Notes</label>
+              <textarea id="notes" name="notes" placeholder="Describe symptoms or any extra information"></textarea>
+            </div>
+            <div class="field full action-row">
+              <button type="submit" class="btn btn-primary" id="bookingSubmit">Book Now</button>
+              <a href="dashboard.html" class="btn btn-outline">Back to Dashboard</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

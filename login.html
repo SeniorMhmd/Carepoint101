@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | CarePoint Clinic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="login">
+  <div id="site-header"></div>
+  <main>
+    <section class="auth-section">
+      <div class="container auth-grid">
+        <div class="auth-side">
+          <span class="eyebrow" style="background:rgba(255,255,255,.16);color:white;">Secure Access</span>
+          <h2>Sign in and manage appointments</h2>
+          <p>Once you log in, you can create, update, and cancel appointments from your dashboard.</p>
+          <ul>
+            <li>Protected client-side dashboard</li>
+            <li>Appointment CRUD operations</li>
+            <li>Clean workflow for quick booking</li>
+          </ul>
+        </div>
+        <div class="form-card">
+          <h2>Login</h2>
+          <p class="muted">Access your patient dashboard.</p>
+          <div id="loginMessage"></div>
+          <form id="loginForm" class="form-grid">
+            <div class="field full">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="field full">
+              <label for="password">Password</label>
+              <input type="password" id="password" name="password" required>
+            </div>
+            <div class="field full">
+              <button type="submit" class="btn btn-primary">Login</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

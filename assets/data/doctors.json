@@ -1,0 +1,8 @@
+[
+  {"id":1,"full_name":"Dr. Sara Al-Harbi","specialty":"Cardiology","experience_years":11,"consultation_fee":300,"bio":"Expert in heart health, patient recovery plans, and preventive cardiology."},
+  {"id":2,"full_name":"Dr. Faisal Nasser","specialty":"Dermatology","experience_years":8,"consultation_fee":220,"bio":"Specialist in skin care, acne treatment, and advanced dermatology consultations."},
+  {"id":3,"full_name":"Dr. Reem Abdullah","specialty":"Pediatrics","experience_years":10,"consultation_fee":250,"bio":"Focused on children's wellness, growth monitoring, and family-centered care."},
+  {"id":4,"full_name":"Dr. Omar Khaled","specialty":"Orthopedics","experience_years":13,"consultation_fee":340,"bio":"Treats bone, joint, and sports-related conditions with modern methods."},
+  {"id":5,"full_name":"Dr. Lina Hassan","specialty":"Neurology","experience_years":9,"consultation_fee":320,"bio":"Handles headaches, nerve disorders, and neurological assessment with care."},
+  {"id":6,"full_name":"Dr. Ahmed Tarek","specialty":"General Medicine","experience_years":7,"consultation_fee":180,"bio":"Provides complete primary care, health checks, and chronic disease follow-up."}
+]
